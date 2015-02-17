@@ -1,5 +1,5 @@
 Welcome to the cs1675 wiki!
-__contact info
+_contact info_
 
 **Charlotte Liu**
 
