@@ -3,5 +3,5 @@ __contact info
 
 **Charlotte Liu**
 
-*email: charlotteyanlau at gmail.com
+* email: charlotteyanlau at gmail.com
 *       xil120 at pitt.edu
