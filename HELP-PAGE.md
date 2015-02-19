@@ -1,5 +1,5 @@
 * Data collection
-*feature choice
+* feature choice
 * Model choice
 * Train
 * Evaluation
