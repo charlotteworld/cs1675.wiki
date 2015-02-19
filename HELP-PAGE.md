@@ -4,4 +4,5 @@
 * Train
 * Evaluation
 
-1. http://archive.ics.uci.edu/ml/
+1. UCI   http://archive.ics.uci.edu/ml/
+2. weka
