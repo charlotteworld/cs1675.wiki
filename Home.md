@@ -6,3 +6,8 @@ _contact info_
 
 * email: charlotteyanlau at gmail.com
 *       xil120 at pitt.edu
+
+**Nathan Hachten**
+
+* email: nhachten at gmail.com
+*       nwh4 at pitt.edu
