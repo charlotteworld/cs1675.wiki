@@ -12,7 +12,7 @@ _contact info_
 * email: nhachten at gmail.com
 *       nwh4 at pitt.edu
 
-**Gong Zhang**
+**Edward Zhang**
 
 * email: awedwardsome at gmail.com
 *       goz2 at pitt.edu
