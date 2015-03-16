@@ -8,3 +8,4 @@ http://quant.stackexchange.com/questions/111/how-can-i-go-about-applying-machine
 http://neuro.bstu.by/ai/0-Minsk-newnew/PDF-stock-prediction/Machin-learning-stock-market-forcasting/machine-learning-2.pdf
 5. Stock Market Prediction Using Hidden Markov
 Models http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6199099
+6. Genetic algorithms approach to feature discretization in artificial neural networks for the prediction of stock price index http://www.sciencedirect.com/science/article/pii/S0957417400000270
