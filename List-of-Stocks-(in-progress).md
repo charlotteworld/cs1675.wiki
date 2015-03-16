@@ -1,4 +1,4 @@
-apple - nasdaq
+apple - nasdaq <\n>
 hp - nyse
 ibm - nyse
 amazon - nasdaq
