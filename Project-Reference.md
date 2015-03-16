@@ -6,3 +6,5 @@ http://eugenezhulenev.com/blog/2014/11/14/stock-price-prediction-with-big-data-a
 http://quant.stackexchange.com/questions/111/how-can-i-go-about-applying-machine-learning-algorithms-to-stock-markets
 4. Machine Learning Techniques for Stock Prediction
 http://neuro.bstu.by/ai/0-Minsk-newnew/PDF-stock-prediction/Machin-learning-stock-market-forcasting/machine-learning-2.pdf
+5. Stock Market Prediction Using Hidden Markov
+Models http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6199099
