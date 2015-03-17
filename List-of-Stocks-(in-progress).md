@@ -19,3 +19,4 @@
 1. * twitter - nyse
 1. * priceline - nasdaq
 1. * ca technologies - nasdaq
+1. qualcomm - nasdaq
