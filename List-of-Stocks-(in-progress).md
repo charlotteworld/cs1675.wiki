@@ -21,3 +21,4 @@
 1. ca technologies - nasdaq
 1. qualcomm - nasdaq
 1. blackberry - nasdaq
+1. netflix - nasdaq
