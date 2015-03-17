@@ -13,3 +13,6 @@ Models http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6199099
 http://www.iaeng.org/publication/IMECS2009/IMECS2009_pp755-760.pdf
 8. A Hybrid Machine Learning System for Stock Market Forecasting 
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.307.6153&rep=rep1&type=pdf
+9. Textual Analysis of Stock Market Prediction
+Using Breaking Financial News: The
+AZFinText System   http://delivery.acm.org/10.1145/1470000/1462204/a12-schumaker.pdf?ip=150.212.2.116&id=1462204&acc=ACTIVE%20SERVICE&key=AA86BE8B6928DDC7%2E3F18A282B75518AA%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=489809063&CFTOKEN=46749778&__acm__=1426550791_96ce52b9859ffe228a0e893069158d5c
