@@ -23,3 +23,4 @@
 1. blackberry - nasdaq
 1. netflix - nasdaq
 1. tesla - nasdaq
+1. us steel - nyse
