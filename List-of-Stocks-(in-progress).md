@@ -25,3 +25,4 @@
 1. tesla - nasdaq
 1. us steel - nyse
 1. ansys - nasdaq
+1. black box - nasdaq
