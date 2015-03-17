@@ -26,3 +26,5 @@
 1. us steel - nyse
 1. ansys - nasdaq
 1. black box - nasdaq
+1. texas instruments - nasdaq
+1. emc - nasdaq
