@@ -22,3 +22,4 @@
 1. qualcomm - nasdaq
 1. blackberry - nasdaq
 1. netflix - nasdaq
+1. tesla - nasdaq
