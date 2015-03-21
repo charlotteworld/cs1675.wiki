@@ -16,6 +16,6 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.307.6153&rep=rep1&type=
 9. Textual Analysis of Stock Market Prediction
 Using Breaking Financial News: The
 AZFinText System   http://delivery.acm.org/10.1145/1470000/1462204/a12-schumaker.pdf?ip=150.212.2.116&id=1462204&acc=ACTIVE%20SERVICE&key=AA86BE8B6928DDC7%2E3F18A282B75518AA%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=489809063&CFTOKEN=46749778&__acm__=1426550791_96ce52b9859ffe228a0e893069158d5c
-
+10.Machine Learning Tools: https://wiki.python.org/moin/PythonForArtificialIntelligence
 
 >1,4,8//3,6,7//2,5,9
