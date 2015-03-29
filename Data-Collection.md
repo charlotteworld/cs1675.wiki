@@ -8,3 +8,5 @@ pandas for EMA
 
 3. http://docs.continuum.io/anaconda/install.html#windows-install
 
+4. http://pandas.pydata.org/pandas-docs/dev/10min.html
+
