@@ -1,4 +1,4 @@
-1. SVM  API 
+1. SVC  API 
 
 http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html
 
